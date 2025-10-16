@@ -1,0 +1,71 @@
+{
+  "status": "ok",
+  "totalResults": 35,
+  "articles": [
+    {
+      "source": {
+        "id": "the-washington-post",
+        "name": "The Washington Post"
+      },
+      "author": "Michelle Ye Hee Lee, Chie Tanaka",
+      "title": "Sanae Takaichi is set to become Japan’s first female prime minister - The Washington Post",
+      "description": "The new leader will take the helm of the world’s fourth-largest economy at a time of unusual political instability, rising prices and increasing regional tensions.",
+      "url": "https://www.washingtonpost.com/world/2025/10/04/sanae-takaichi-japan-prime-minister/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/HNFZLKUWK6OY2IRHCJTFYIJIYQ_size-normalized.jpg&w=1440",
+      "publishedAt": "2025-10-04T07:51:41Z",
+      "content": "Sanae Takaichi, a hardline conservative security hawk, is set to become Japans new and first female prime minister, taking the helm of the country with the worlds fourth-largest economy at a time of … [+95 chars]"
+    },
+    {
+      "source": {
+        "id": "axios",
+        "name": "Axios"
+      },
+      "author": "Julianna Bragg",
+      "title": "More than 300,000 Venezuelans at risk of deportation under new Supreme Court ruling - Axios",
+      "description": "The Supreme Court ruled Trump can remove TPS protections from Venezuelans once again.",
+      "url": "https://www.axios.com/2025/10/03/trump-venezuela-deportations-supreme-court-ruling",
+      "urlToImage": "https://images.axios.com/ykI1fH7GoR70OepGqOZZiDzPfOU=/0x0:4000x2250/1366x768/2025/10/03/1759530364453.jpeg",
+      "publishedAt": "2025-10-04T07:30:14Z",
+      "content": "What they're saying: \"Although the posture of the case has changed, the parties' legal arguments and relative harms generally have not,\" the court order said. \"The same result that we reached in May … [+1631 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Haaretz"
+      },
+      "author": "Haaretz",
+      "title": "Israel Mulls Which Palestinian Prisoners to Release, Prepares to Send Negotiating Team - Haaretz",
+      "description": "***",
+      "url": "https://www.haaretz.com/israel-news/2025-10-04/ty-article-live/senior-hamas-official-says-hostage-release-within-72-hours-is-unrealistic-theoretical/00000199-ad00-ddb4-abdd-efbc3ee90000",
+      "urlToImage": "https://img.haarets.co.il/bs/0000018d-9c88-d92c-a9ed-fff9e1210001/90/a0/0309578e4ec9ac722fb4783a3011/final-desktop.png?precrop=1000,581,x0,y0&height=630&width=1200",
+      "publishedAt": "2025-10-04T06:56:00Z",
+      "content": "Britain's police on Saturday questioned six people, who were arrested on suspicion of terror offenses after the attack on a synagogue in northwest England on Thursday's Jewish day of observation, Yom… [+1193 chars]"
+    },
+    {
+      "source": {
+        "id": "the-washington-post",
+        "name": "The Washington Post"
+      },
+      "author": "Anne Branigin, Samantha Chery, Amber Ferguson, Shayna Jacobs",
+      "title": "Sean ‘Diddy’ Combs was sentenced to over 4 years. Here’s what’s next. - The Washington Post",
+      "description": "The judge ordered Combs to pay a fine of $500,000 and imposed five years of supervised release once he completes his sentence. His defense is planning to appeal.",
+      "url": "https://www.washingtonpost.com/entertainment/music/2025/10/03/diddy-sentenced-prison-time-sean-combs/",
+      "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/X26OA6H7IRCDVFG4VTWXSDSDFY.JPG&w=1440",
+      "publishedAt": "2025-10-04T06:35:43Z",
+      "content": "NEW YORK Sean Diddy Combs was sentenced Friday to just over four years in prison, after a lengthy hearing during which Combs apologized to the ex-girlfriends who had accused him of sex trafficking, a… [+47 chars]"
+    },
+    {
+      "source": {
+        "id": "the-globe-and-mail",
+        "name": "The Globe And Mail"
+      },
+      "author": "Sally Brompton",
+      "title": "Your daily horoscope: October 4, 2025 - The Globe and Mail",
+      "description": "Your daily horoscope for Saturday, October 4, 2025",
+      "url": "https://www.theglobeandmail.com/life/horoscopes/article-your-daily-horoscope-october-4-2025/",
+      "urlToImage": "https://www.theglobeandmail.com/resizer/v2/LMZRFELKY5CP7NSCTCPEMNCFII.png?auth=47107fdfbf7ea0ccde091a624e8a92236787276e7c23c335aea3275bb34aa7eb&width=1200&height=800&quality=80&smart=true",
+      "publishedAt": "2025-10-04T04:01:00Z",
+      "content": "Open this photo in gallery:Libra.iStockPhoto / Getty Images\r\nDont fret too much about your money situation over the coming year because for the most part it will take care of itself. Instead, focus y… [+2960 chars]"
+    }
+  ]
+}
